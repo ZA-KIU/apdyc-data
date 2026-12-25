@@ -1,0 +1,7 @@
+{
+  "city": "Tbilisi",
+  "temperature": 14,
+  "condition": "cloudy",
+  "updated": "2026-01-15 09:00",
+  "note": "Sample data for SJAA class use. Values are placeholders, not live readings."
+}

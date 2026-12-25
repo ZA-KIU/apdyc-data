@@ -1,0 +1,35 @@
+{
+  "note": "Sample data for SJAA class use. Values are placeholders, not live readings. The teams are invented.",
+  "table": [
+    {
+      "team": "Tbilisi Lions",
+      "played": 12,
+      "points": 27
+    },
+    {
+      "team": "Batumi Dolphins",
+      "played": 12,
+      "points": 24
+    },
+    {
+      "team": "Kutaisi Eagles",
+      "played": 12,
+      "points": 22
+    },
+    {
+      "team": "Rustavi Steel",
+      "played": 12,
+      "points": 17
+    },
+    {
+      "team": "Telavi Vines",
+      "played": 12,
+      "points": 13
+    },
+    {
+      "team": "Gori Castle",
+      "played": 12,
+      "points": 9
+    }
+  ]
+}

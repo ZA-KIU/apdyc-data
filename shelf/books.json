@@ -1,0 +1,35 @@
+{
+  "note": "Sample data for SJAA class use. Values are placeholders, not live readings. Page counts vary by edition.",
+  "books": [
+    {
+      "title": "The Knight in the Panther's Skin",
+      "author": "Shota Rustaveli",
+      "pages": 240
+    },
+    {
+      "title": "The Little Prince",
+      "author": "Antoine de Saint-Exupery",
+      "pages": 96
+    },
+    {
+      "title": "Treasure Island",
+      "author": "Robert Louis Stevenson",
+      "pages": 240
+    },
+    {
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "pages": 200
+    },
+    {
+      "title": "The Hobbit",
+      "author": "J. R. R. Tolkien",
+      "pages": 310
+    },
+    {
+      "title": "Around the World in Eighty Days",
+      "author": "Jules Verne",
+      "pages": 250
+    }
+  ]
+}
