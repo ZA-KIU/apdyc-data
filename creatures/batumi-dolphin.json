@@ -1,0 +1,7 @@
+{
+  "name": "Batumi Dolphin",
+  "habitat": "Black Sea coast",
+  "speed": 8,
+  "type": "swimmer",
+  "image": "batumi-dolphin.svg"
+}

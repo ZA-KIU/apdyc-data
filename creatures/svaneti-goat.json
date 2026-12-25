@@ -1,0 +1,7 @@
+{
+  "name": "Svaneti Goat",
+  "habitat": "Stone towers",
+  "speed": 5,
+  "type": "climber",
+  "image": "svaneti-goat.svg"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Kazbegi Eagle",
+  "habitat": "High mountains",
+  "speed": 9,
+  "type": "flyer",
+  "image": "kazbegi-eagle.svg"
+}

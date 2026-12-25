@@ -1,1 +1,19 @@
-1
+{
+  "creatures": [
+    "mtatsminda-fox",
+    "kazbegi-eagle",
+    "batumi-dolphin",
+    "kura-turtle",
+    "vardzia-bat",
+    "kakheti-hare",
+    "svaneti-goat",
+    "borjomi-trout"
+  ],
+  "labels": [
+    "name",
+    "habitat",
+    "speed",
+    "type",
+    "image"
+  ]
+}

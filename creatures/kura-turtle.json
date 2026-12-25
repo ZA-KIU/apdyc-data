@@ -1,0 +1,7 @@
+{
+  "name": "Kura Turtle",
+  "habitat": "River banks",
+  "speed": 2,
+  "type": "swimmer",
+  "image": "kura-turtle.svg"
+}
